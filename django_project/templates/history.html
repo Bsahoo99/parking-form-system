@@ -1,0 +1,36 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parking Ticket History</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>Parking Ticket History</h1>
+
+    <form method="post">
+        
+        {{ form.region }}
+        {{ form.day_of_week }}
+        <input type="submit" value="Submit">
+    </form>
+    <br>
+    <table>
+        <tr>
+            <th>Street Address</th>
+            <th>Time</th>
+            <th>Date</th>
+        </tr>
+        {% for ticket in tickets %}
+            <tr>
+                <td>{{ ticket.street_address }}</td>
+                <td>{{ ticket.time|time:"H:i" }}</td>
+                <td>{{ ticket.time|date:"m/d/Y" }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="{% url 'home' %}">Back to Home</a>
+</body>
+</html>

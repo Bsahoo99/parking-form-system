@@ -1,0 +1,23 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Log Parking Ticket</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>Log a Parking Ticket</h1>
+
+    <form method="post">
+        
+        {{ form.as_p }}
+        <input type="submit" value="Submit">
+    </form>
+    <br>
+    <a href="{% url 'history' %}">View History</a>
+
+    <br>
+    <a href="{% url 'history' %}">View History</a>
+</body>
+</html>
