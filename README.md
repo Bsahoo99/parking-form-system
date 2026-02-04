@@ -14,7 +14,7 @@ This project refactors the regional parking system to use Django form classes in
 ## Project Structure
 
 ```
-project-5-django-parking-form-system/
+parking-form-system/
 ├── manage.py
 ├── pyproject.toml
 ├── poetry.lock
